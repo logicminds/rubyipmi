@@ -9,9 +9,9 @@ module Rubyipmi::Ipmitool
     # Set the boot device
     def bootdevice(device, persistent = false)
       @options["cmdargs"] = if persistent
-                              "chassis bootdev #{device}"
+                              ["chassis", "bootdev", device]
                             else
-                              "chassis bootparam set bootflag force_#{device}"
+                              ["chassis", "bootparam", "set", "bootflag", "force_#{device}"]
                             end
       value = runcmd
       @options.delete_notify("cmdargs")
