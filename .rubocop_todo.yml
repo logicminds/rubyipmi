@@ -11,8 +11,6 @@
 Layout/EmptyLineAfterGuardClause:
   Exclude:
     - 'lib/rubyipmi/freeipmi/commands/basecommand.rb'
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
     - 'lib/rubyipmi/freeipmi/connection.rb'
     - 'lib/rubyipmi/freeipmi/errorcodes.rb'
 
@@ -68,20 +66,6 @@ Naming/MemoizedInstanceVariableName:
   Exclude:
     - 'lib/rubyipmi/freeipmi/commands/bmc.rb'
 
-# Offense count: 5
-# This cop supports safe autocorrection (--autocorrect).
-# Configuration parameters: EnforcedStyle.
-# SupportedStyles: separated, grouped
-Style/AccessorGrouping:
-  Exclude:
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
-
-# Offense count: 4
-# This cop supports unsafe autocorrection (--autocorrect-all).
-Style/CollectionQuerying:
-  Exclude:
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
-
 # Offense count: 2
 # This cop supports safe autocorrection (--autocorrect).
 # Configuration parameters: Keywords, RequireColon.
@@ -89,15 +73,6 @@ Style/CollectionQuerying:
 Style/CommentAnnotation:
   Exclude:
     - 'lib/rubyipmi/freeipmi/connection.rb'
-
-# Offense count: 4
-# This cop supports safe autocorrection (--autocorrect).
-# Configuration parameters: EnforcedStyle, SingleLineConditionsOnly, IncludeTernaryExpressions.
-# SupportedStyles: assign_to_condition, assign_inside_condition
-Style/ConditionalAssignment:
-  Exclude:
-    - 'lib/rubyipmi/freeipmi/commands/chassis.rb'
-    - 'lib/rubyipmi/freeipmi/commands/chassisconfig.rb'
 
 # Offense count: 52
 # This cop supports unsafe autocorrection (--autocorrect-all).
@@ -111,12 +86,6 @@ Style/FrozenStringLiteralComment:
     - 'lib/rubyipmi/freeipmi/commands/bmcconfig.rb'
     - 'lib/rubyipmi/freeipmi/commands/bmcdevice.rb'
     - 'lib/rubyipmi/freeipmi/commands/bmcinfo.rb'
-    - 'lib/rubyipmi/freeipmi/commands/chassis.rb'
-    - 'lib/rubyipmi/freeipmi/commands/chassisconfig.rb'
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
-    - 'lib/rubyipmi/freeipmi/commands/power.rb'
-    - 'lib/rubyipmi/freeipmi/commands/sensors.rb'
     - 'lib/rubyipmi/freeipmi/connection.rb'
     - 'lib/rubyipmi/freeipmi/errorcodes.rb'
     - 'spec/Vagrantfile'
@@ -150,9 +119,6 @@ Style/GuardClause:
   Exclude:
     - 'lib/rubyipmi/freeipmi/commands/basecommand.rb'
     - 'lib/rubyipmi/freeipmi/commands/bmcinfo.rb'
-    - 'lib/rubyipmi/freeipmi/commands/chassis.rb'
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
     - 'spec/integration/power_spec.rb'
 
 # Offense count: 1
@@ -164,19 +130,12 @@ Style/HashSyntax:
   Exclude:
     - 'spec/spec_helper.rb'
 
-# Offense count: 2
-# This cop supports safe autocorrection (--autocorrect).
-Style/IfUnlessModifier:
-  Exclude:
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
-
 # Offense count: 9
 # This cop supports unsafe autocorrection (--autocorrect-all).
 # Configuration parameters: EnforcedStyle, Recursive.
 # SupportedStyles: literals, strict
 Style/MutableConstant:
   Exclude:
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
     - 'lib/rubyipmi/freeipmi/connection.rb'
     - 'lib/rubyipmi/freeipmi/errorcodes.rb'
     - 'spec/Vagrantfile'
@@ -223,7 +182,6 @@ Style/RedundantBegin:
 # This cop supports unsafe autocorrection (--autocorrect-all).
 Style/RedundantInterpolation:
   Exclude:
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
     - 'spec/integration/rubyipmi_spec.rb'
 
 # Offense count: 2
@@ -237,9 +195,6 @@ Style/RedundantParentheses:
 Style/RedundantRegexpArgument:
   Exclude:
     - 'lib/rubyipmi/freeipmi/commands/bmcconfig.rb'
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
-    - 'lib/rubyipmi/freeipmi/commands/sensors.rb'
 
 # Offense count: 1
 # This cop supports safe autocorrection (--autocorrect).
@@ -254,9 +209,6 @@ Style/RedundantReturn:
   Exclude:
     - 'lib/rubyipmi/freeipmi/commands/basecommand.rb'
     - 'lib/rubyipmi/freeipmi/commands/bmcinfo.rb'
-    - 'lib/rubyipmi/freeipmi/commands/chassis.rb'
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
 
 # Offense count: 7
 # This cop supports safe autocorrection (--autocorrect).
@@ -272,13 +224,6 @@ Style/RescueStandardError:
 Style/SelectByRegexp:
   Exclude:
     - 'spec/spec_helper.rb'
-
-# Offense count: 2
-# This cop supports safe autocorrection (--autocorrect).
-# Configuration parameters: AllowModifier.
-Style/SoleNestedConditional:
-  Exclude:
-    - 'lib/rubyipmi/freeipmi/commands/fru.rb'
 
 # Offense count: 3
 # This cop supports unsafe autocorrection (--autocorrect-all).
@@ -309,4 +254,3 @@ Style/ZeroLengthPredicate:
   Exclude:
     - 'lib/rubyipmi/freeipmi/commands/bmc.rb'
     - 'lib/rubyipmi/freeipmi/commands/bmcconfig.rb'
-    - 'lib/rubyipmi/freeipmi/commands/lan.rb'
