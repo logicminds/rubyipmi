@@ -11,12 +11,12 @@ module Rubyipmi::Ipmitool
     def identify(status = false, delay = 0)
       options["cmdargs"] = if status
                              if delay.between?(1, 255)
-                               "chassis identify #{delay}"
+                               ["chassis", "identify", delay.to_s]
                              else
-                               "chassis identify 255"
+                               ["chassis", "identify", "255"]
                              end
                            else
-                             "chassis identify 0"
+                             ["chassis", "identify", "0"]
                            end
       # Run the command
       value = runcmd
@@ -79,7 +79,7 @@ module Rubyipmi::Ipmitool
     end
 
     def status
-      options["cmdargs"] = "chassis status"
+      options["cmdargs"] = ["chassis", "status"]
       value = runcmd
       options.delete_notify("cmdargs")
       {:result => @result, :value => value}
@@ -87,7 +87,7 @@ module Rubyipmi::Ipmitool
 
     # A currently unsupported method to retrieve the led status
     def identifystatus
-      options["cmdargs"] = "chassis identify status"
+      options["cmdargs"] = ["chassis", "identify", "status"]
       value = runcmd
       options.delete_notify("cmdargs")
       @result.chomp.split(":").last.strip if value
